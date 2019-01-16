@@ -15,6 +15,7 @@ Please feel free to contribute!
 
 ### Relevant details about the Amiga hardware
 
+- This and that about the [[PAL video output format|PAL Video Output]].
 - This and that about the [[memory|Memory]].
 - This and that about the [[CIAs|CIAs]].
 - This and that about the [[keyboard|Keyboard]].
@@ -29,4 +30,3 @@ Please feel free to contribute!
 - [Board schematics](https://www.amigawiki.org/doku.php?id=en:service:schematics)
 - [Memory map](https://www.amigacoding.com/index.php/Amiga_memory_map)
 - [Kickstart disassembly](http://wandel.ca/homepage/execdis/exec_disassembly.txt)
-
