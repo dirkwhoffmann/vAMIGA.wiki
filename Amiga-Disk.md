@@ -33,21 +33,22 @@ Hence,
   - the upper side is called side 1.
 - Tracks are numbered from 0 to 159.
 - Sectors count up from cylinder 0 side 0 sector 0 (outermost cylinder, lower side).
-    Track      Cylinder. Head.  Sectors
-    ————————————
-    0.             0.     0.        0 - 10
-    1              0.     1.         11 - 21
-    2.             1.      0.        22 - 32
-    3.             1      1.         33 - 43
+    
+      Track   Cylinder   Head   Sectors
+      -------------------------------------
+        0      0         0         0 -   10
+        1      0         1        11 -   21
+        2      1         0        22 -   32
+        3      1         1        33 -   43
+                    ...
+      158     79         0      1738 - 1748
+      159     79         1      1749 - 1759
 
-    158.         79    0.     1738 - 1748
-    159.         79.    1    1749 - 1759
-
-Converting the track number is easy: 
+Conversion is easy: 
 
     Cylinder     = track / 2
     Head         = track % 2
-    Track.       = 2 * cylinder + head 
+    Track        = 2 * cylinder + head 
     Sector range = track * 11, …, track * 11 + 10 
 
 Warning: The Hardware Reference Manual states that DSKSIDE*=0 implies the upper head. This is because the signal is inverted (like many other CIA signals, too). Hence, writing 1 into DSKSIDE* selects side 0 (lower head).
