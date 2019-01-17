@@ -19,7 +19,8 @@ Please feel free to contribute!
 - This and that about the [[memory|Memory]].
 - This and that about the [[CIAs|CIAs]].
 - This and that about the [[keyboard|Keyboard]].
-- This and that about the [[Amiga Disk Format (ADF)|ADF]].
+- This and that about the [[Amiga Disk|Amiga Disk]].
+- This and that about the [[Amiga Disk File Format (ADF)|ADF]].
 
 ### Software architecture of SAE
 
