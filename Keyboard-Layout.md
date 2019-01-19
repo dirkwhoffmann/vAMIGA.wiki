@@ -21,10 +21,10 @@ There are multiple Amiga keyboards out there. They differ
 
 vAmiga will let the user choose a keyboard language in the hardware preferences which influences the appearance of the virtual keyboard. Four physical layouts will be provided: 
 
-  - A1000 ansi like
-  - A1000 iso like
-  - A500 ansi line (will be used for the A2000, too)
-  - A500 iso like (will be used for the A2000, too)
+  - A1000 ANSI like
+  - A1000 ISO like
+  - A500 ANSI line (will be used for the A2000, too)
+  - A500 ISO like (will be used for the A2000, too)
  
 ### Physical key shapes:
 
