@@ -6,7 +6,6 @@ Please feel free to contribute!
 
 ### Project management 
 
-- [[How to migrate a C64 into an Amiga?|Migration plan]] 
 - [[Milestones|Milestones]]
 
 ### Proposed software architecture of vAMIGA
