@@ -20,7 +20,7 @@ Hence,
   - Note that a track is followed by a track gap which is *about* 696 bytes (varies with drive speed)  
     Hence, 
       - a track *usually* occupies 11968 + 696 = 12664 bytes
-      - a disk *usually* occupies 80 * 11 *  12664 = 11.144.320 bytes 
+      - a disk *usually* occupies 80 * 2 *  12664 = 2.026.240 bytes 
 
 
 ### Physical layout and number schemes 
