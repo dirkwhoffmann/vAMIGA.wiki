@@ -8,7 +8,7 @@ Amiga PAL Video Output (to be continued)
 
 Horizontal and vertical blanking area 
 
-![Screen areas](http://www.dirkwhoffmann.de/vAMIGA/pics/screen.gif)
+![Screen areas](http://www.dirkwhoffmann.de/vAMIGA/pics/screen.png)
 
 DMA cycles and pixels: 
 
