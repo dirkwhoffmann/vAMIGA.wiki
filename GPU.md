@@ -1,0 +1,1 @@
+Current architecture of the GPU pipeline:
