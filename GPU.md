@@ -1,6 +1,6 @@
 Current architecture of the GPU pipeline:
 
-![GPU](http://www.dirkwhoffmann.de/vAMIGA/pics/GPU.png)
+![GPU](http://www.dirkwhoffmann.de/vAMIGA/pics/GPU2.png)
 
 Emulating the Amiga requires a different GPU pipeline than the one used in VirtualC64. This has the following implications: 
 
