@@ -11,6 +11,7 @@ Please feel free to contribute!
 ### Proposed software architecture of vAMIGA
 
 - First draft of the [[run loop|Run loop]] 
+- First draft of the  [[GPU pipeline|GPU]]
 
 ### Relevant details about the Amiga hardware
 
