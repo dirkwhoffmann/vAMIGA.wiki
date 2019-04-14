@@ -4,10 +4,6 @@ This wiki has been set up to collect emulator relevant details of the Amiga and 
 
 Please feel free to contribute!
 
-### Project management 
-
-- [[Milestones|Milestones]]
-
 ### Proposed software architecture of vAMIGA
 
 - First draft of the [[run loop|Run loop]] 
