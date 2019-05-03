@@ -22,7 +22,7 @@ Please feel free to contribute!
 ### Software architecture of SAE
 
 - Points of interest in the [[SAE bootstrap code|SAE Bootstrapping]].
-- How the CPU [[program counter|SAE Program Counter]] is handled.
+
 ### Useful Links
 
 - Home of [SAE](http://scriptedamigaemulator.net), the Scriptable Amiga Emulator
