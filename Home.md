@@ -25,7 +25,7 @@ Please feel free to contribute!
 
 ### Important projects related to vAmiga
 
-- [Amiga Assembly] for Visual Studio Code
+- [[Amiga Assembly]] for Visual Studio Code
 
 ### Useful Links
 
