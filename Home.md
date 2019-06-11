@@ -26,7 +26,7 @@ Please feel free to contribute!
 ### Important projects related to vAmiga
 
 - [[Amiga Assembly]] for Visual Studio Code
-- [Alpine9000's Amiga examples](https://github.com/alpine9000/amiga_examples)
+- [Amiga examples](https://github.com/alpine9000/amiga_examples) by Alpine9000
 
 ### Useful Links
 
