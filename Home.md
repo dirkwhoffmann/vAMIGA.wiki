@@ -34,6 +34,7 @@ Please feel free to contribute!
 - [Board schematics](https://www.amigawiki.org/doku.php?id=en:service:schematics)
 - [Memory map](https://www.amigacoding.com/index.php/Amiga_memory_map)
 - [Kickstart disassembly](http://wandel.ca/homepage/execdis/exec_disassembly.txt)
+- [Amiga Trademarks](https://ftp.fau.de/aminet/docs/misc/Amiga-Trademarks.pdf)
 
 ### Literature
 
