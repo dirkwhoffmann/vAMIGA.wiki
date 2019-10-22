@@ -25,6 +25,7 @@ Please feel free to contribute!
 
 ### Misc
 
+- [[How to convert an Amiga EXE file to an ADF image|EXE2ADF]]
 - [[ADF Naming Scheme]] on PlanetEmu
 
 ### Important projects related to vAmiga
