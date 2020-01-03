@@ -31,6 +31,7 @@ Please feel free to contribute!
 ### Misc
 
 - [[How to convert an Amiga EXE file to an ADF image|EXE2ADF]]
+- How to install the [[Alpine9000 tool chain]]
 - [[ADF Naming Scheme]] on PlanetEmu
 
 ### Important projects related to vAmiga
