@@ -34,8 +34,8 @@ sudo mkdir /usr/local/amiga/vgcc
 sudo mkdir /usr/local/amiga/vgcc/ndk
 sudo mkdir /usr/local/amiga/vgcc/ndk/include
 sudo mkdir /usr/local/amiga/vgcc/ndk/lib
-cp -r ndk_3.9/include/include_i/* /usr/local/amiga/vgcc/ndk/include
-cp -r ndk_3.9/include/include_h/* /usr/local/amiga/vgcc/ndk/include
-cp -r ndk_3.9/include/linker_libs/* /usr/local/amiga/vgcc/ndk/lib
+sudo cp -r ndk_3.9/include/include_i/* /usr/local/amiga/vgcc/ndk/include
+sudo cp -r ndk_3.9/include/include_h/* /usr/local/amiga/vgcc/ndk/include
+sudo cp -r ndk_3.9/include/linker_libs/* /usr/local/amiga/vgcc/ndk/lib
 ```
 
