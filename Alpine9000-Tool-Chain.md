@@ -18,7 +18,7 @@ cp vasmm68k_mot /usr/local/bin
 
 ```
 curl -OL http://sun.hasenbraten.de/vlink/release/vlink.tar.gz
-tar zxfv vlink.tar.gz`
+tar zxfv vlink.tar.gz
 cd vlink
 make
 cp vlink /usr/local/bin
