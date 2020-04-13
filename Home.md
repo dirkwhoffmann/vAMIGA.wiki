@@ -16,7 +16,6 @@ Please feel free to contribute!
 
 ### Relevant details about the Amiga hardware
 
-- This and that about the [[PAL video output format|PAL Video Output]].
 - This and that about the [[memory|Memory]].
 - This and that about the [[CIAs|CIAs]].
 - This and that about the [[keyboard layout|Keyboard Layout]] of different Amigas.
@@ -32,6 +31,7 @@ Please feel free to contribute!
 
 ### Important projects related to vAmiga
 
+- [CPUtester](https://eab.abime.net/showthread.php?t=98747) thread on EAB
 - [[Amiga Assembly]] for Visual Studio Code
 - [Amiga examples](https://github.com/alpine9000/amiga_examples) by Alpine9000
 - [Compiler Explorer](https://franke.ms/cex) for the 68000 CPU
