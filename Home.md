@@ -24,10 +24,6 @@ Please feel free to contribute!
 - This and that about the [[Amiga Disk|Amiga Disk]].
 - This and that about the [[Amiga Disk File Format (ADF)|ADF]].
 
-### Software architecture of SAE
-
-- Points of interest in the [[SAE bootstrap code|SAE Bootstrapping]].
-
 ### Misc
 
 - [[How to convert an Amiga EXE file to an ADF image|EXE2ADF]]
