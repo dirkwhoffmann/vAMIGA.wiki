@@ -11,4 +11,4 @@ Important notes about the disk controller:
 
 0x4489 = 0100010010001001 is the SYNC sequence.
 
-"After the controller has found this word, it knows that data starts here and reads it without error. It does not matter if these are sync words or legal data. A renewed synchronization is possible only after the completion ofthe read process."
+"After the controller has found this word, it knows that data starts here and reads it without error. It does not matter if these are sync words or legal data. A renewed synchronization is possible only after the completion of the read process."
