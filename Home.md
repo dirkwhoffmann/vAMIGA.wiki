@@ -21,11 +21,17 @@ Please feel free to contribute!
 - This and that about the [[keyboard layout|Keyboard Layout]] of different Amigas.
 - This and that about the [[keyboard Controller|Keyboard Controller]].
 - This and that about the [[Amiga Disk|Amiga Disk]].
+
+### Information related to ADFs
+
 - This and that about the [[Amiga Disk File Format (ADF)|ADF]].
+- [[How to convert an Amiga EXE file to an ADF image|EXE2ADF]]
+- [Classic Workbenches](https://eab.abime.net/showthread.php?t=98747) in HDF format
+- [The ADF format FAQ](http://lclevy.free.fr/adflib/adf_info.html)
+- Some information about the [Amiga Fast File System (FFS)](https://wiki.osdev.org/FFS_(Amiga))
 
 ### Misc
 
-- [[How to convert an Amiga EXE file to an ADF image|EXE2ADF]]
 - How to install the [[Alpine9000 tool chain]]
 - [[ADF Naming Scheme]] on PlanetEmu
 
