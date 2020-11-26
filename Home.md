@@ -23,13 +23,6 @@ Please feel free to contribute!
 - This and that about the [[Amiga Disk|Amiga Disk]].
 - This and that about the [[Amiga Disk File Format (ADF)|ADF]].
 
-### Information related to ADFs
-
-- [[How to convert an Amiga EXE file to an ADF image|EXE2ADF]]
-- [Classic Workbenches](https://eab.abime.net/showthread.php?t=98747) in HDF format
-- [The ADF format FAQ](http://lclevy.free.fr/adflib/adf_info.html)
-- Some information about the [Amiga Fast File System (FFS)](https://wiki.osdev.org/FFS_(Amiga))
-
 ### Misc
 
 - How to install the [[Alpine9000 tool chain]]
