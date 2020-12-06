@@ -4,29 +4,36 @@ This wiki has been set up to collect emulator relevant details of the Amiga and 
 
 Please feel free to contribute!
 
-
-### Compatibility list
-
-- List of titles with [[known issues or configuration requirements|Compatibility]]. 
-
-### Proposed software architecture of vAMIGA
+### Proposed software architecture of vAmiga (NEEDS UPDATE)
 
 - First draft of the [[run loop|Run loop]] 
 - First draft of the  [[GPU pipeline|GPU]]
 
-### Relevant details about the Amiga hardware
+### Amiga hardware
 
 - This and that about the [[memory|Memory]].
 - This and that about the [[CIAs|CIAs]].
 - This and that about the [[keyboard layout|Keyboard Layout]] of different Amigas.
 - This and that about the [[keyboard Controller|Keyboard Controller]].
-- This and that about the [[Amiga Disk|Amiga Disk]].
-- This and that about the [[Amiga Disk File Format (ADF)|ADF]].
 
-### Misc
+### Amiga floppy disks
+
+- The [The Amiga Disk File FAQ](http://lclevy.free.fr/adflib/adf_info.html) by Laurent Clevy
+- The [ADFlib Page](http://lclevy.free.fr/adflib/api.html) by Laurent Clevy
+- The [ADFlib](https://github.com/lclevy/ADFlib) at Github
+- [The ADF format FAQ](http://lclevy.free.fr/adflib/adf_info.html)
+- Some information about the [Amiga Fast File System (FFS)](https://wiki.osdev.org/FFS_(Amiga))
+- [[ADF Naming Scheme]] on PlanetEmu
+
+### Amiga hard drives
+
+- [Classic Workbenches](http://classicwb.abime.net/index.htm) in HDF format
+
+### Tooling
 
 - How to install the [[Alpine9000 tool chain]]
-- [[ADF Naming Scheme]] on PlanetEmu
+- [[How to convert an Amiga EXE file to an ADF image|EXE2ADF]]
+- [[How to convert brainfile.xml into a C structure|XML2C]]
 
 ### Important projects related to vAmiga
 
