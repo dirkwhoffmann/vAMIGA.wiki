@@ -4,10 +4,10 @@ This wiki has been set up to collect emulator relevant details of the Amiga and 
 
 Please feel free to contribute!
 
-### Software architecture of vAmiga
+### Software Architecture
 
-- General architecture of the [[run loop|Run loop]] 
-- First draft of the [[GPU pipeline|GPU]] (outdated)
+- Architecture of the [[run loop|Run loop]] in vAmiga 1.1
+- Architecture of the [[GPU pipeline|GPU]] in vAmiga 1.1
 
 ### Links (Floppy disks)
 
