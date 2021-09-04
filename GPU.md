@@ -1,3 +1,3 @@
 Architecture of the GPU pipeline:
 
-![GPU](https://dirkwhoffmann.github.io/vAmiga/wiki/gpupipeline.gif)
+![GPU](https://dirkwhoffmann.github.io/vAmiga/wiki/gpupipeline.png)
