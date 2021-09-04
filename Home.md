@@ -9,14 +9,7 @@ Please feel free to contribute!
 - General architecture of the [[run loop|Run loop]] 
 - First draft of the [[GPU pipeline|GPU]] (outdated)
 
-### Amiga hardware
-
-- This and that about the [[memory|Memory]].
-- This and that about the [[CIAs|CIAs]].
-- This and that about the [[keyboard layout|Keyboard Layout]] of different Amigas.
-- This and that about the [[keyboard Controller|Keyboard Controller]].
-
-### Amiga floppy disks
+### Links (Floppy disks)
 
 - The [The Amiga Disk File FAQ](http://lclevy.free.fr/adflib/adf_info.html) by Laurent Clevy
 - The [ADFlib Page](http://lclevy.free.fr/adflib/api.html) by Laurent Clevy
