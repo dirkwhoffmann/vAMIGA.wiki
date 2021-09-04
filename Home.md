@@ -4,10 +4,10 @@ This wiki has been set up to collect emulator relevant details of the Amiga and 
 
 Please feel free to contribute!
 
-### Proposed software architecture of vAmiga (NEEDS UPDATE)
+### Software architecture of vAmiga
 
-- First draft of the [[run loop|Run loop]] 
-- First draft of the  [[GPU pipeline|GPU]]
+- General architecture of the [[run loop|Run loop]] 
+- First draft of the [[GPU pipeline|GPU]] (outdated)
 
 ### Amiga hardware
 
