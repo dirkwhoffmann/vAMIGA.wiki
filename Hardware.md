@@ -7,4 +7,21 @@ Machine 1:
 - Agnus: 8372A
 - Denise: 8362R8
 
-![alt Logic board](https://github.com/dirkwhoffmann/vAMIGA/boards/A500_1_small.jpg)
+  ![alt Logic board](https://dirkwhoffmann.github.io/vAmiga/boards/A500_1_small.jpg)
+
+Machine 2:
+
+- Before upgrading
+
+  - Board: A500 6A
+  - CPU: 68000 
+  - Agnus: 8372A
+  - Denise: 8362R8
+
+  ![alt Logic board](https://dirkwhoffmann.github.io/vAmiga/boards/A500_2_orig_small.jpg)
+
+- After upgrading
+  - CPU: 68030 33MHz
+  - FPU: MC68882
+
+  ![alt Logic board](https://dirkwhoffmann.github.io/vAmiga/boards/A500_2_upgrade_small.jpg)
