@@ -9,6 +9,10 @@ Please feel free to contribute!
 - Architecture of the [[run loop|Run loop]] in vAmiga 1.1
 - Architecture of the [[GPU pipeline|GPU]] in vAmiga 1.1
 
+### Test Hardware
+
+- Overview over the [[test hardware|Hardware]] I own
+
 ### Links (Floppy disks)
 
 - The [The Amiga Disk File FAQ](http://lclevy.free.fr/adflib/adf_info.html) by Laurent Clevy
