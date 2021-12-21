@@ -25,3 +25,21 @@ Machine 2:
   - FPU: MC68882
 
   ![alt Logic board](https://dirkwhoffmann.github.io/vAmiga/boards/A500_2_upgrade_small.jpg)
+
+Machine 5:
+
+- Board: A500 Rev. 3 (type 2)
+- CPU: 68000 
+- Agnus: 8371 (OCS)
+- Denise: 8362R8
+
+  ![alt Logic board](https://dirkwhoffmann.github.io/vAmiga/boards/A500_5_small.jpg)
+
+Machine 6:
+
+- Board: A500+ Rev. 8A
+- CPU: 68000 
+- Agnus: 8375R0
+- Denise: 8373R4PD (ECS)
+
+  ![alt Logic board](https://dirkwhoffmann.github.io/vAmiga/boards/A500_6_small.jpg)
