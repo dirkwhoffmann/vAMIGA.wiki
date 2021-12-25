@@ -56,21 +56,21 @@ Retro shell is the debug console of vAmiga. It provides a simple but powerful co
     vAmiga% server gdb start file 8082
     Waiting for process 'file' to launch.
 
-This command tells the GDB server to listen on port 8082. `file` is the name of the process we want to attach to. Later, when our compiled program will be loaded in vAmiga, `file` will be the name of the process that belongs to our sample program. This process does not yet exist, which is acknowledged by vAmiga with an appropriate message. Now, the server is waiting in the background for the process to show up. In this pending state, the server is still inactive which means that it does not allow any client to connect yet. 
+This command tells the GDB server to listen on port 8082. `file` is the name of the process we want to attach to. Later, when our compiled program will be loaded in vAmiga, `file` will be the name of the process that belongs to our sample program. This process does not yet exist, which is acknowledged by vAmiga with an appropriate message. At his point, the server is waiting in the background for the process to show up. The server is still inactive which means that it does not allow any client to connect yet. 
 
-Next we load our compiled program into vAmiga. The easiest way is to drag and drop the EXE program into the emulator. In this case, vAmiga automatically converts the EXE file into a bootable ADF. It also generates a startup-sequence for us that automatically loads the EXE programs when the disk is inserted into the boot drive. Please note the ADF creator renames the dragged in executable to `file` on the ADF to avoid naming issues. This is reason why we had to specify 'file' as the process name above. 
+Next we load our compiled program into vAmiga. The easiest way to do so is to drag and drop the EXE file into the emulator. In this case, vAmiga automatically converts the EXE file into a bootable ADF. It also generates a startup-sequence that automatically loads the EXE file. Please note the current ADF creator renames the dragged in executable to `file` to avoid naming issues. This is reason why we had to specify `file` as the process name above. 
 
-Now we only have to wait a few seconds for the program to load. Shortly after the program has started, the pending GDB server wakes up and attaches to the previously specified process:
+Now we have to wait a few seconds for the program to load. Shortly after the program has started, the pending GDB server wakes up and attaches to the previously specified process:
 
 ![load](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/load.png)
 
 ## Launching GDB
 
-From now on the GDB server is ready to accept external connections on port 8082. At this point, we start the AmigaOS port of GDB on our host operating system:
+From now on the GDB server is ready to accept external connections on port 8082. At this point, we can start GDB on our host operating system:
 
     m68k-amigaos-gdb prime.exe
 
-The GNU debugger comes up:
+After hitting return, the GNU debugger comes up:
 
 ```
 GNU gdb (GDB) 10.0.50.211207-144216-git
@@ -80,7 +80,7 @@ Reading symbols from prime.exe...
 (gdb)
 ```
 
-The debugger launches and we can connect to vAmiga's GDB server with the target remote command: 
+Now we can connect to vAmiga's GDB server with the target remote command: 
 
 ```
 (gdb) target remote :8082
@@ -94,21 +94,21 @@ On the emulator side, we can check the connection status by typing in
 
     server gdb inspect
 
-This command displays some status information about the current server state as well as a small statistics about received and sent packages. 
+This command displays some status information about the current server state as well as a small statistics about the number of packages that have been sent back and forth over the socket connection so far. 
 
 ![connect](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/connect.png)
 
-In our example, the server is now in CONNECTED state which means that a stable connection with the GDB client has been established. Connection state is also indicated by a small icon in the status bar. As you might have notices, this icon has changed several times by now. Besides the off state, four different server states can be distinguished. 
+In our example, the server is now in `CONNECTED` state which means that a stable connection with the GDB client has been established. The connection state is also indicated by a small icon in the status bar. As you might have already noticed, this icon has changed several times by now. Besides the off state in which no icon is displayed, four different server states can be distinguished:
 
 ![icons](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/icons.png)
 
 From left to right: 
-1. The server is waiting for a process to start.
+1. The server is waiting for the debug process to launch.
 2. The server is ready and waiting for a client to connect.
 3. The server is connected to a client.
 4. The server has encountered a connection error.
 
-The error state icon should never be displayed for a longer time. If an  error occurs, vAmiga is supposed to disconnect the client and either shut the server down or put it back into one of the non-error states.
+The error state icon should never be displayed for a longer amount of time. If an error occurs, vAmiga is supposed to disconnect the client and either shut the server down or put it back into one of the non-error states.
 
 From now on we can debug the program in GDB. By issuing the following commands, we advice GDB to switch to split view, set a breakpoint, and continue emulation:
 
