@@ -110,7 +110,7 @@ From left to right:
 
 The error state icon should never be displayed for a longer amount of time. If an error occurs, vAmiga is supposed to disconnect the client and either shut the server down or put it back into one of the non-error states.
 
-From now on we can debug the program in GDB. By issuing the following commands, we advice GDB to switch to split view, set a breakpoint, and continue emulation:
+From now on we can debug the program in GDB. By issuing the following, we advice GDB to switch to split view with the 'layout' command, set a breakpoint with the 'b' command, and continue emulation with the 'c' command:
 
 ```
 layout split
@@ -128,7 +128,7 @@ Now we can single-step through our program with the `s` command, or inspect the 
 
 Please note that `m68k-amigaos-gdb` has some limitations w.r.t. to variable inspection. With the version used in this demonstration, only local variables and function parameters can be analysed.
 
-vAmiga's GDB server is in a very early stage at the moment. It is meant to be a proof-of-concept implemention instead of a productive tool. In fact, only a few protocol command are supported yet which means that it is not possible to use all GDB features at the time of writing this blog post. As always, bug reports are highly appreciated. I also welcome all developers who want to extend the functionality or to connect vAmiga to their own debugging front-ends. To get an impression about the implementation, potential developers are advised to have a look at the following file where the handlers of all supported commands of the GDB serial protocol are implemented:
+vAmiga's GDB server is in a very early stage at the moment. It is meant to be a proof-of-concept implemention instead of a productive tool. In fact, only a few protocol commands are supported yet which means that it is not possible to use all GDB features at the time of writing this blog post. As always, bug reports are highly appreciated. I also welcome all developers who want to extend the functionality or to connect vAmiga to their own debugging front-ends. To get an impression about the implementation, potential developers are advised to have a look at the following file where the handlers of all supported commands of the GDB serial protocol are implemented:
 
     /Emulator/Misc/RemoteServers/GdbServerCmds.cpp
 
