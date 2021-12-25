@@ -56,7 +56,7 @@ Next we load our compiled program into vAmiga. The easiest way is to drag and dr
 
 Now we only have to wait a few seconds for the program to load. Shortly after the program has started, the pending GDB server wakes up and attaches to the previously specified process:
 
-[load](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/load.png)
+![load](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/load.png)
 
 From now on the GDB server is ready to accept external connections on port 8082. At this point, we start the AmigaOS port of GDB on our host operating system:
 
@@ -88,11 +88,11 @@ On the emulator side, we can check the connection status by typing in
 
 This command displays some status information about the current server state as well as a small statistics about received and sent packages. 
 
-[connect](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/connect.png)
+![connect](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/connect.png)
 
 In our example, the server is now in CONNECTED state which means that a stable connection with the GDB client has been established. Connection state is also indicated by a small icon in the status bar. As you might have notices, this icon has changed several times by now. Besides the off state, four different server states can be distinguished. 
 
-[icons](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/icons.png)
+![icons](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/icons.png)
 
 From left to right: 
 1. The server is waiting for a process to start.
@@ -112,11 +112,11 @@ c
 
 Emulation continues until the breakpoint has been hit:
 
-[continue](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/continue.png)
+![continue](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/continue.png)
 
 Using the `s` command, we can single-step through our program and display values with the `print` command:
 
-[step](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/step.png)
+![step](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/step.png)
 
 Please note that `m68k-amigaos-gdb` has some limitations w.r.t. to printing the values of variables. With the version used in this demonstration, only the variables of local variables and function parameters can be displayed.
 
