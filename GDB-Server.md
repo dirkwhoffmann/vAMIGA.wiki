@@ -1,6 +1,10 @@
 # GDB Support in vAmiga
 
-In this blog post, the GDB server functionality of vAmiga is published as a feature preview. It's purpose is to inform about the upcoming feature and to get feedback from potential users. The GDB server will be an official part of vAmiga 2.0 and can be tested with all upcoming beta builds. We demonstrate the functionality by debugging the following small C program that prints the series of prime numbers to the console: 
+In this blog post, the GDB server of vAmiga is described as a feature preview. It's purpose is to inform about the upcoming functionality and to get feedback from potential users. The GDB server will be an official part of vAmiga 2.0 and can be tested with all upcoming beta builds. 
+
+## Compiling the test program
+
+We demonstrate the feature by debugging the following small C program that prints the series of prime numbers to the console: 
 
 ```C
 #include <stdio.h>
@@ -26,26 +30,28 @@ int main(int argc, char *argv[])
 }
 ```
 
-The program computes the series of prime numbers and prints it to the console. To debug the program in vAmiga, we have to compile it into an Amiga EXE file first. This can be done by using the [AmigaOS port](https://github.com/bebbo/amiga-gcc) of the GCC Compiler Collection by Stefan Franke. For the rest of the article we assume the compiler collection has been installed on your machine. After compiling the collection on macOS with default settings, you should be able to spot the generated binaries in the following directory:
+To debug the program in vAmiga, we have to compile it into an Amiga executable first. This can be done easily by using the [AmigaOS port](https://github.com/bebbo/amiga-gcc) of the GCC Compiler Collection by Stefan Franke. For the rest of the article we assume the compiler collection has been installed on your machine. E.g., after compiling the collection on macOS with default settings, you should be able to spot the generated binaries in the following directory:
 
     /opt/amiga/bin
 
-Besides others, this directory contains the following programs:
+Besides others, this directory contains the following two programs:
 
     m68k-amigaos-gcc
     m68k-amigaos-gdb
 
-The first program allows us to compile the test program into an EXE file:
+The first program allows us to compile the test program into an Amiga EXE file:
 
     m68k-amigaos-gcc prime.c -g -mcrt=nix13 -o prime.exe
 
-Option `-g` instructs the compiler to generate debug information. Option `-mcrt=nix13` is needed because we want to run the program on a virtual Amiga with Kickstart 1.3.
+Option `-g` instructs the compiler to generate debug information. Option `-mcrt=nix13` is needed because we want to run the program on a virtual Amiga with Kickstart 1.3. If everything works as expected, an Amiga executable called `prime.exe` has been created. 
 
-Next, we start vAmiga and open RetroShell by clicking on the corresponding toolbar icon. 
+## Launching vAmiga
+
+Next, we start vAmiga and click on the following toolbar icon to open the retro shell:
 
 ![open](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/open.png)
 
-RetroShell is the debug console of vAmiga. It provides a simple but powerful command line interface to control the emulator. In vAmiga 2.0, a rudimentary GDB server can be activated within the console. The server allows an instance of GDB running on the host OS to connect to the emulator via a socket connection. To activate the server, type in the following command:
+Retro shell is the debug console of vAmiga. It provides a simple but powerful command line interface to control the emulator. In vAmiga 2.0, a rudimentary GDB server can be activated within the console. The server allows an instance of GDB to connect to the emulator via a socket connection. To activate the server, type in the following command:
 
     vAmiga% server gdb start file 8082
     Waiting for process 'file' to launch.
@@ -57,6 +63,8 @@ Next we load our compiled program into vAmiga. The easiest way is to drag and dr
 Now we only have to wait a few seconds for the program to load. Shortly after the program has started, the pending GDB server wakes up and attaches to the previously specified process:
 
 ![load](https://dirkwhoffmann.github.io/vAmiga/wiki/gdb/load.png)
+
+## Launching GDB
 
 From now on the GDB server is ready to accept external connections on port 8082. At this point, we start the AmigaOS port of GDB on our host operating system:
 
