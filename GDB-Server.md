@@ -53,10 +53,10 @@ Next, we start vAmiga and click on the following toolbar icon to open the retro 
 
 Retro shell is the debug console of vAmiga. It provides a simple but powerful command line interface to control the emulator. In vAmiga 2.0, a rudimentary GDB server can be activated within the console. The server allows an instance of GDB to connect to the emulator via a socket connection. To activate the server, type in the following command:
 
-    vAmiga% server gdb start file 8082
+    vAmiga% server gdb attach file
     Waiting for process 'file' to launch.
 
-This command tells the GDB server to listen on port 8082. `file` is the name of the process we want to attach to. Later, when our compiled program will be loaded in vAmiga, `file` will be the name of the process that belongs to our sample program. This process does not yet exist, which is acknowledged by vAmiga with an appropriate message. At his point, the server is waiting in the background for the process to show up. The server is still inactive which means that it does not allow any client to connect yet. 
+This command tells the GDB server to attach to a process named 'file'. Later, when our compiled program will be loaded in vAmiga, `file` will be the name of the process that belongs to our sample program. At the moment, this process does not yet exist. The server is still inactive which means that it does not allow any client to connect yet. However, a launch daemon is running silently in the background observing the AmigaOS process list. Once the process is found, the launch daemon will start the GDB server for us.
 
 Next we load our compiled program into vAmiga. The easiest way to do so is to drag and drop the EXE file into the emulator. In this case, vAmiga automatically converts the EXE file into a bootable ADF. It also generates a startup-sequence that automatically loads the EXE file. Please note the current ADF creator renames the dragged in executable to `file` to avoid naming issues. This is reason why we had to specify `file` as the process name above. 
 
